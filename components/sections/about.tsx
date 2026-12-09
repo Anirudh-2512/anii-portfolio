@@ -13,10 +13,14 @@ export function About() {
         <Reveal>
           <div className="profile-grid">
             <div className="profile-identity">
-              <div className="profile-monogram">
-                {assets.portrait ? <Image src={assets.portrait} alt={candidate.name} width={360} height={360} /> : <span aria-hidden="true">{initials}<span>.</span></span>}
-                <ArrowDownRight size={24} aria-hidden="true" />
-              </div>
+              {assets.portrait ? (
+                <Image className="profile-portrait" src={assets.portrait} alt={candidate.name} width={413} height={531} />
+              ) : (
+                <div className="profile-monogram">
+                  <span aria-hidden="true">{initials}<span>.</span></span>
+                  <ArrowDownRight size={24} aria-hidden="true" />
+                </div>
+              )}
               <h3>{candidate.name}</h3>
               <p><MapPin size={15} aria-hidden="true" /> {candidate.location}</p>
             </div>

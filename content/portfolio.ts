@@ -29,7 +29,7 @@ export const assets = {
   mobilePoster: "/images/apex-car-mobile.webp",
   soundtrack: "/audio/apex-f1-background.mp3",
   socialImage: "/images/apex-share.webp",
-  portrait: null as string | null,
+  portrait: "/images/anirudh-singh.jpg",
   resume: null as string | null,
   cv: null as string | null,
   deloitte: null as string | null,

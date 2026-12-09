@@ -177,7 +177,7 @@ main:focus, section[tabindex="-1"]:focus { outline: none; }
 .profile-monogram > span { font: 800 clamp(56px, 10vw, 128px)/1 var(--display); letter-spacing: -.03em; }
 .profile-monogram > span > span, .profile-monogram > svg { color: var(--red-text); }
 .profile-monogram > svg { position: absolute; right: 12px; bottom: 12px; }
-.profile-monogram img { width: 100%; height: 100%; object-fit: cover; }
+.profile-portrait { display: block; width: 100%; max-width: 275px; height: auto; border: 1px solid #343d4c; }
 .profile-identity h3 { margin-top: 12px; font: 700 29px/1.05 var(--display); }
 .profile-identity p { display: flex; gap: 4px; align-items: center; margin-top: 5px; color: var(--muted); font-size: 12px; }
 .profile-copy p, .profile-focus p { color: var(--muted); }
@@ -391,6 +391,7 @@ html[data-recruiter="true"] .reading-progress, html[data-static="true"] .reading
   .profile-grid, .credential-grid, .event-list, .form-row { grid-template-columns: 1fr; }
   .profile-identity { display: grid; column-gap: 12px; grid-template-columns: 95px minmax(0, 1fr); align-items: end; }
   .profile-monogram { grid-row: span 2; aspect-ratio: 1; }
+  .profile-portrait { grid-row: span 2; }
   .profile-monogram > svg { width: 14px; height: 14px; bottom: 4px; right: 4px; }
   .profile-identity h3 { margin-top: 0; }
   .profile-identity p { align-self: start; }

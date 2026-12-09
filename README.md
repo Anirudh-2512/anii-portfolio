@@ -25,7 +25,7 @@ The uploaded F1 soundtrack is bundled at `public/audio/apex-f1-background.mp3`. 
 ## Edit the portfolio
 
 - `content/portfolio.ts` holds the candidate, project, skills, credential, and participation data. Case studies are generated from the project entries.
-- Put an original portrait in `public/images/` and set `assets.portrait` to its URL to replace the AS monogram.
+- The About Me portrait is `public/images/anirudh-singh.jpg`. Its URL is set in `assets.portrait`.
 - Put original résumé and CV PDFs in `public/resume/`. Set `assets.resume` and `assets.cv` after validating the files. The printable `/resume` route works with the current data.
 - With publication consent, put the supplied Deloitte original at `public/certificates/deloitte-technology-job-simulation.pdf` and set `assets.deloitte`. The credential currently appears without a PDF link.
 - The project illustrations are labeled diagrams. Public source and live URLs were matched to all three projects. LexiChat's linked source uses Next.js API routes, and the case study follows the linked implementation. The supplied LinkedIn URL encountered a human-verification challenge during the audit.
