@@ -20,7 +20,7 @@ export function Projects() {
                   <h3>{project.title}</h3>
                   <p className="project-summary">{project.summary}</p>
                   <ul className="tag-list" aria-label="Selected technologies">{project.stack.slice(0, 3).map((tech) => <li key={tech}>{tech}</li>)}</ul>
-                  <Link href={`/projects/${project.slug}`} className="card-link" aria-label={`Case study for ${project.title}`}>Case study <ArrowUpRight size={18} aria-hidden="true" /></Link>
+                  <Link href={`/projects/${project.slug}`} className="card-link" aria-label={`View ${project.title}`}>View <ArrowUpRight size={18} aria-hidden="true" /></Link>
                 </div>
               </article>
             ))}

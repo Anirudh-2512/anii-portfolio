@@ -31,7 +31,9 @@ test("navigates to all three static case studies and their verified destinations
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const { title, live, repo } of cases) {
     await page.goto("/#projects");
-    await page.getByRole("link", { name: `Case study for ${title}` }).click();
+    const projectLink = page.getByRole("link", { name: `View ${title}`, exact: true });
+    await expect(projectLink).toHaveText("View");
+    await projectLink.click();
     await expect(page.getByRole("heading", { name: title, exact: true })).toBeVisible();
     await expect(page.getByRole("heading", { name: "Scope & limitations" })).toBeVisible();
     await expect(page.getByRole("link", { name: "Live project" })).toHaveAttribute("href", live);
@@ -107,7 +109,7 @@ test("starts the soundtrack after interaction when autoplay is blocked", async (
   await expect(pause).toBeVisible();
   await expect.poll(() => audio.evaluate((track: HTMLAudioElement) => track.currentTime)).toBeGreaterThan(.1);
   expect(trackRequests.some((url) => url.endsWith(assets.soundtrack))).toBe(true);
-  await page.getByRole("link", { name: "Case study for LexiChat" }).click();
+  await page.getByRole("link", { name: "View LexiChat", exact: true }).click();
   await expect(page).toHaveURL(/\/projects\/lexichat$/);
   await expect(audio).toHaveJSProperty("paused", false);
 
