@@ -259,6 +259,8 @@ main:focus, section[tabindex="-1"]:focus { outline: none; }
 .footer-inner p, .footer-name, .back-top { color: var(--muted); font-size: 11px; }
 .footer-name { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .footer-name i { width: 13px; height: 1px; background: var(--red); transform: rotate(-40deg); }
+.footer-source { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; color: var(--muted); font-size: 13px; }
+.footer-source:hover { color: var(--text); text-decoration: underline; }
 .back-top { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
 .back-top:hover { color: var(--text); }
 
