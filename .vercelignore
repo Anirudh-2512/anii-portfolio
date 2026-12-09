@@ -1,0 +1,9 @@
+assets/source/
+attachments/
+library-files/
+shared/
+scratch/
+work/
+tests/
+test-results/
+playwright-report/
