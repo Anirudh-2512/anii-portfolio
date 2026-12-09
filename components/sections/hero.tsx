@@ -9,6 +9,9 @@ export function Hero() {
   return (
     <section id="home" tabIndex={-1} className="hero">
       <div className="frame">
+        <ExternalLink href="https://github.com/Anirudh-2512/anii-portfolio" className="button button-secondary hero-source">
+          <Github size={16} aria-hidden="true" /> GitHub repository
+        </ExternalLink>
         <div className="hero-grid">
           <div className="hero-copy">
             <div className="hero-kicker eyebrow"><span aria-hidden="true" /> {brandName} / ENGINEER IN MOTION</div>
